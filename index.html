@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>__TITLE__</title>
+    <meta name="description" content="__DESCRIPTION__" />
+    <script>
+      (function (d, w) {
+        d.classList.add("js");
+        try {
+          var first = /[?&]entrance=(first|hold)(&|$)/.test(w.location.search);
+          var home = /^\/(?:index\.html)?$/.test(w.location.pathname);
+          var navigation = w.performance.getEntriesByType("navigation")[0];
+          var coveredAt = Number(w.sessionStorage.getItem("lv-covered"));
+          var covered = coveredAt > 0 && Date.now() - coveredAt < 15e3;
+          var fromTransition = covered && navigation?.type === "navigate";
+          w.sessionStorage.removeItem("lv-covered");
+          if (first) w.sessionStorage.removeItem("lv-booted");
+          else if (!home && w.sessionStorage.getItem("lv-booted") === "1") {
+            d.classList.add("lv-return");
+            if (fromTransition) d.classList.add("lv-covered");
+          }
+        } catch (e) {}
+        // This must work even when the client entry point never downloads.
+        w.showStaticPage = function () {
+          if (d.classList.contains("is-ready")) return;
+          d.classList.remove(
+            "js",
+            "has-scrollbar",
+            "lv-return",
+            "lv-covered",
+            "is-loading",
+            "lenis-stopped",
+          );
+          d.classList.add("reveal-failsafe", "static-page");
+          d.style.removeProperty("overflow");
+          document
+            .querySelectorAll("#main, .header, .footer")
+            .forEach(function (el) {
+              el.removeAttribute("inert");
+            });
+        };
+        w.__lvRevealFailsafe = setTimeout(function () {
+          if (!d.classList.contains("is-loading")) w.showStaticPage();
+        }, 2500);
+        // Also release a stalled entrance if the module started but threw.
+        setTimeout(w.showStaticPage, 15000);
+        d.classList.add("has-scrollbar");
+        w.__lvScrollbarFailsafe = setTimeout(function () {
+          if (!w.__lvScrollbarMounted) d.classList.remove("has-scrollbar");
+        }, 4e3);
+      })(document.documentElement, window);
+    </script>
+    <link rel="icon" href="/media/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/media/fonts/mulish-variable-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/base.css" />
+    <link rel="stylesheet" href="/media/assets/lavida.css" />
+    <link rel="stylesheet" href="/startup.css" />
+    <link rel="modulepreload" href="/media/assets/motion.js" />
+    <script type="module" src="/src/main.jsx"></script>
+  </head>
+  <body class="__BODY_CLASS__" data-route="__ROUTE__">
+    <!--app-->
+  </body>
+</html>

@@ -1,0 +1,43 @@
+/* Show the identity and construction lines before the theme takes over. */
+html.js:not(.is-loading):not(.is-ready) .plate__word > span,
+html.js.lv-return:not(.is-loading):not(.is-ready) .sheet__name {
+  transform: none;
+}
+
+html.js:not(.is-loading):not(.is-ready)
+  .loader[data-entrance="outline"]
+  .plate__line {
+  transform: none;
+}
+
+/* The server-rendered document should be usable even without client scripts. */
+html:not(.js) :is(.loader, .sheet, .route-progress) {
+  display: none !important;
+}
+html:not(.js) .hero-stage {
+  height: auto;
+  --wipe: 0px;
+}
+html:not(.js) [data-hero-next] {
+  margin-block-start: 0;
+}
+html:not(.js) .hero__glyph {
+  transform: none;
+}
+html:not(.js) .menu.is-open {
+  clip-path: none;
+  background: var(--lv-dune);
+}
+html:not(.js) .menu__preview {
+  display: none;
+}
+html:not(.js) .menu__nav-panel {
+  width: 100%;
+}
+
+.hero__glyph img,
+.plate__word img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
