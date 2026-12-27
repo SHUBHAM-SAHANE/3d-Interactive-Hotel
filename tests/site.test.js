@@ -12,6 +12,16 @@ test("all 287 frames of each responsive sequence are available", () => {
       assert.ok(statSync(file).size > 0, file);
     }
   }
+  for (const orientation of ["portrait", "landscape"]) {
+    let bytes = 0;
+    for (let i = 0; i < 97; i++) {
+      const frame = `dist/media/video/hero/mobile/${orientation}/f_${String(i).padStart(3, "0")}.webp`;
+      const size = statSync(frame).size;
+      assert.ok(size > 0, frame);
+      bytes += size;
+    }
+    assert.ok(bytes < 3_000_000, `${orientation} sequence exceeds 3 MB`);
+  }
 });
 
 const chromeOptions = {
@@ -132,6 +142,7 @@ test("production pages and interactions", async (t) => {
         : { width: 1280, height: 800 },
       isMobile: mobile,
       hasTouch: mobile,
+      deviceScaleFactor: mobile ? 3 : 1,
     });
     page.on("pageerror", (error) => errors.push(error.message));
     page.on("console", (msg) => {
@@ -158,13 +169,34 @@ test("production pages and interactions", async (t) => {
     assert.equal(await page.locator("main").count(), 1);
     assert.equal(await page.locator("footer").count(), 1);
   }
-  async function hero(page) {
+  async function hero(page, touch = false) {
     await page.goto("/");
     await ready(page, "/");
     await page.locator("canvas.hero__video.is-drawn").waitFor();
     const firstFrame = await heroFrame(page);
-    await page.mouse.move(180, 450);
-    await page.mouse.wheel(0, 1100);
+    if (touch) {
+      const cdp = await page.context().newCDPSession(page);
+      for (let swipe = 0; swipe < 4; swipe++) {
+        await cdp.send("Input.dispatchTouchEvent", {
+          type: "touchStart",
+          touchPoints: [{ x: 180, y: 550 }],
+        });
+        for (let y = 500; y >= 200; y -= 50) {
+          await cdp.send("Input.dispatchTouchEvent", {
+            type: "touchMove",
+            touchPoints: [{ x: 180, y }],
+          });
+        }
+        await cdp.send("Input.dispatchTouchEvent", {
+          type: "touchEnd",
+          touchPoints: [],
+        });
+      }
+      await cdp.detach();
+    } else {
+      await page.mouse.move(180, 450);
+      await page.mouse.wheel(0, 1100);
+    }
     await page.waitForFunction(
       () =>
         (document.querySelector(".page-scroll") || document.scrollingElement)
@@ -205,7 +237,34 @@ test("production pages and interactions", async (t) => {
   }
   await page.close();
   const mobile = await openPage(true);
-  await hero(mobile);
+  const mobileFrames = [];
+  mobile.on("request", (request) => {
+    const path = new URL(request.url()).pathname;
+    if (
+      path.includes("/video/hero/") &&
+      path !== "/media/video/hero/v4/640/f_000.webp"
+    ) {
+      mobileFrames.push(path);
+    }
+  });
+  // Simulate startup falling back to the poster before the animation arrives.
+  let releaseMotion;
+  const motionReady = new Promise((resolve) => {
+    releaseMotion = resolve;
+  });
+  await mobile.route("**/media/assets/motion.js", async (route) => {
+    await motionReady;
+    await route.continue();
+  });
+  const mobileHero = hero(mobile, true);
+  try {
+    await mobile.locator("html.static-page").waitFor({ state: "attached" });
+  } finally {
+    releaseMotion();
+  }
+  await mobileHero;
+  assert.ok(mobileFrames.length > 0);
+  assert.ok(mobileFrames.every((path) => path.includes("/mobile/portrait/")));
   await mobile.close();
   assert.deepEqual(errors, []);
 });

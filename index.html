@@ -46,7 +46,7 @@
           if (!d.classList.contains("is-loading")) w.showStaticPage();
         }, 2500);
         // Also release a stalled entrance if the module started but threw.
-        setTimeout(w.showStaticPage, 15000);
+        w.__startupFailsafe = setTimeout(w.showStaticPage, 15000);
         d.classList.add("has-scrollbar");
         w.__lvScrollbarFailsafe = setTimeout(function () {
           if (!w.__lvScrollbarMounted) d.classList.remove("has-scrollbar");

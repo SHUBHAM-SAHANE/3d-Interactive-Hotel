@@ -31,6 +31,9 @@ function HeroStage() {
               data-frame-count="287"
               data-frames-phone="/media/video/hero/v3/phone/f_{i}.webp"
               data-frame-phone-crop="790 0 980 1440"
+              data-mobile-frame-count="97"
+              data-mobile-portrait-frames="/media/video/hero/mobile/portrait/f_{i}.webp"
+              data-mobile-landscape-frames="/media/video/hero/mobile/landscape/f_{i}.webp"
               aria-hidden="true"
             />
           </div>
@@ -105,9 +108,9 @@ function HeroStage() {
             <span className="hero__f2-line" aria-hidden="true" />
             <div className="container container--bleed hero__f2-cols">
               <p className="t-base hero__f2-body">
-                SHUBH Hotel brings together boutique stays rooted in the
-                places we call home. Our first hotels take their cues from
-                Jaipur’s courtyards and Udaipur’s lakeside neighbourhoods.
+                SHUBH Hotel brings together boutique stays rooted in the places
+                we call home. Our first hotels take their cues from Jaipur’s
+                courtyards and Udaipur’s lakeside neighbourhoods.
               </p>
               <p className="t-base hero__f2-body">
                 We make room for the small rituals of travel. A cup of masala
