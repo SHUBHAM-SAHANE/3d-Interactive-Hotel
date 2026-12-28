@@ -62,13 +62,13 @@ export default function Footer() {
                       <li>
                         <a
                           className="footer__link"
-                          href="/projects/kesar-haveli/"
+                          href="/projects/aruz-palace/"
                           data-image="/media/projects/2026/10/granvia-aerial-dusk-1-768x429.webp"
                           data-srcset="/media/projects/2026/10/granvia-aerial-dusk-1.webp 2000w, /media/projects/2026/10/granvia-aerial-dusk-1-300x167.webp 300w, /media/projects/2026/10/granvia-aerial-dusk-1-1024x571.webp 1024w, /media/projects/2026/10/granvia-aerial-dusk-1-768x429.webp 768w, /media/projects/2026/10/granvia-aerial-dusk-1-1536x857.webp 1536w, /media/projects/2026/10/granvia-aerial-dusk-1-1200x670.webp 1200w"
-                          data-location="Jaipur, Rajasthan"
+                          data-location="Nashik, Maharashtra"
                           data-latest=""
                         >
-                          Kesar Haveli
+                          Aruz palace
                         </a>
                       </li>
                       <li>
@@ -76,10 +76,10 @@ export default function Footer() {
                           className="footer__item"
                           data-image="/media/projects/2026/11/la-vida-group-escala-brisbane-768x413.webp"
                           data-srcset="/media/projects/2026/11/la-vida-group-escala-brisbane.webp 2400w, /media/projects/2026/11/la-vida-group-escala-brisbane-300x161.webp 300w, /media/projects/2026/11/la-vida-group-escala-brisbane-1024x550.webp 1024w, /media/projects/2026/11/la-vida-group-escala-brisbane-768x413.webp 768w, /media/projects/2026/11/la-vida-group-escala-brisbane-1536x826.webp 1536w, /media/projects/2026/11/la-vida-group-escala-brisbane-2048x1101.webp 2048w, /media/projects/2026/11/la-vida-group-escala-brisbane-1200x645.webp 1200w"
-                          data-location="Udaipur, Rajasthan"
+                          data-location="Akole, Maharashtra"
                           data-blur=""
                         >
-                          Neel Mahal
+                          shubh palace
                         </span>
                       </li>
                       <li>
@@ -111,11 +111,11 @@ export default function Footer() {
                 <p className="footer__blurb t-base">
                   <a
                     className="footer__link"
-                    href="https://www.google.com/maps/search/?api=1&amp;query=Jaipur%2C+Rajasthan%2C+India"
+                    href="https://www.google.com/maps/search/?api=1&amp;query=Nashik%2C+Maharashtra%2C+India"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Jaipur, Rajasthan, India
+                    Nashik, Maharashtra, India
                   </a>
                 </p>{" "}
               </div>

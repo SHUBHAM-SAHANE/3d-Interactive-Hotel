@@ -113,7 +113,7 @@ function Showcase() {
             className="pager__item"
             type="button"
             data-go="0"
-            aria-label="Go to Kesar Haveli"
+            aria-label="Go to Aruz palace"
           >
             <span className="pager__track" aria-hidden="true">
               <span className="pager__fill" />
@@ -151,13 +151,13 @@ function Showcase() {
                   className="project-card__name t-3xl t-headline"
                   data-module="reveal"
                 >
-                  Kesar Haveli
+                  Aruz palace
                 </h2>
                 <p
                   className="project-card__address t-base"
                   data-module="reveal"
                 >
-                  Jaipur, Rajasthan
+                  Nashik, Maharashtra
                 </p>{" "}
               </div>
               <p className="status" data-status="pre-construction">
@@ -189,10 +189,10 @@ function Showcase() {
             </div>
             <a
               className="project-card__media"
-              href="/projects/kesar-haveli/"
-              aria-label="Explore hotel: Kesar Haveli"
-              data-transition-title="Kesar Haveli"
-              data-transition-meta="Jaipur, Rajasthan"
+              href="/projects/aruz-palace/"
+              aria-label="Explore hotel: Aruz palace"
+              data-transition-title="Aruz palace"
+              data-transition-meta="Nashik, Maharashtra"
               data-module="reveal"
               data-reveal="items"
             >
@@ -213,9 +213,9 @@ function Showcase() {
             </a>
             <a
               className="project-card__cta footer__link"
-              href="/projects/kesar-haveli/"
-              data-transition-title="Kesar Haveli"
-              data-transition-meta="Jaipur, Rajasthan"
+              href="/projects/aruz-palace/"
+              data-transition-title="Aruz palace"
+              data-transition-meta="Nashik, Maharashtra"
             >
               <span data-module="reveal">Explore Hotel</span>
               <svg
@@ -252,13 +252,13 @@ function Showcase() {
                   className="project-card__name t-3xl t-headline"
                   data-module="reveal"
                 >
-                  Neel Mahal
+                  shubh palace
                 </h2>
                 <p
                   className="project-card__address t-base"
                   data-module="reveal"
                 >
-                  Udaipur, Rajasthan
+                  Akole, Maharashtra
                 </p>{" "}
               </div>
               <p className="status" data-status="launching-soon">

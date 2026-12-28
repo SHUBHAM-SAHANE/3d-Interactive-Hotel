@@ -156,8 +156,8 @@ function ProjectHero() {
             data-module="dialog-trigger"
             aria-haspopup="dialog"
             aria-controls="register-interest"
-            data-context="kesar-haveli"
-            data-context-title="Kesar Haveli"
+            data-context="aruz-palace"
+            data-context-title="Aruz palace"
           >
             Register Interest
           </button>
@@ -220,7 +220,7 @@ function ProjectHero() {
             data-when="cue"
             data-cue="sketch:0.6"
           >
-            Jaipur, Rajasthan
+            Nashik, Maharashtra
           </p>
           <h1
             className="phero__name t-3xl"
@@ -232,7 +232,7 @@ function ProjectHero() {
             data-cue="sketch:0.6"
             data-delay="0.1"
           >
-            Kesar Haveli
+            Aruz palace
           </h1>
         </div>
         <p
@@ -271,13 +271,13 @@ function Overview() {
           </h2>
           <div className="poverview__text t-base">
             <p data-module="reveal" data-reveal="lines" data-delay="0.15">
-              Kesar Haveli is a boutique hotel concept for Jaipur, with shaded
-              courtyards and a café inspired by Rajasthan’s food traditions.
+              Aruz palace is a boutique hotel concept for Nashik, with shaded
+              courtyards and a café inspired by Maharashtra’s food traditions.
             </p>
             <p data-module="reveal" data-reveal="lines" data-delay="0.25">
               Arched entrances and planted terraces lead to quiet places to sit.
-              The hotel takes its cues from Jaipur’s courtyard homes and
-              sandstone streets.
+              The hotel takes its cues from the courtyards and stonework of
+              traditional Maharashtrian homes.
             </p>
             <p
               className="wp-block-paragraph"
@@ -288,13 +288,11 @@ function Overview() {
           </div>
         </div>
         <table className="specs" data-module="hold-hover" data-items="tbody tr">
-          <caption className="visually-hidden">
-            Kesar Haveli at a glance
-          </caption>
+          <caption className="visually-hidden">Aruz palace at a glance</caption>
           <tbody>
             <tr className="is-lit">
               <th scope="row">Location</th>
-              <td>Jaipur, Rajasthan</td>
+              <td>Nashik, Maharashtra</td>
             </tr>
             <tr>
               <th scope="row">Setting</th>
@@ -325,7 +323,7 @@ function Collage() {
       className="collage"
       data-module="collage"
       data-pin-container=""
-      aria-label="Kesar Haveli gallery"
+      aria-label="Aruz palace gallery"
     >
       <figure className="collage__item collage__item--1" data-ref="main">
         <img
@@ -484,7 +482,7 @@ function ProjectDetails() {
         <div className="container approach__body">
           <div className="approach__text t-base">
             <p data-module="reveal" data-reveal="lines" data-delay="0.15">
-              The courtyard is the centre of Kesar Haveli. It gives guests a
+              The courtyard is the centre of Aruz palace. It gives guests a
               place for tea, a break from the afternoon heat and a quiet moment
               between visits to the city.
             </p>
@@ -497,7 +495,7 @@ function ProjectDetails() {
         <div
           className="reel"
           data-module="reel"
-          aria-label="Kesar Haveli images"
+          aria-label="Aruz palace images"
         >
           <ul className="reel__track" data-ref="track">
             <li className="reel__item">
@@ -728,13 +726,13 @@ function ProjectDetails() {
                   className="project-card__name t-3xl t-headline"
                   data-module="reveal"
                 >
-                  Neel Mahal
+                  shubh palace
                 </h3>
                 <p
                   className="project-card__address t-base"
                   data-module="reveal"
                 >
-                  Udaipur, Rajasthan
+                  Akole, Maharashtra
                 </p>{" "}
               </div>
               <p className="status" data-status="launching-soon">
@@ -863,9 +861,9 @@ function RegisterInterest() {
         <span aria-hidden="true" />
       </button>
       <h2 className="rdialog__title t-base" id="ri-title">
-        Kesar Haveli
+        Aruz palace
       </h2>
-      <p className="rdialog__place">Jaipur, Rajasthan</p>
+      <p className="rdialog__place">Nashik, Maharashtra</p>
       <form
         data-hs-do-not-collect="true"
         className="rdialog__form"
@@ -880,7 +878,7 @@ function RegisterInterest() {
           value="register"
           data-ref="type"
         />
-        <input type="hidden" name="project" value="kesar-haveli" />
+        <input type="hidden" name="project" value="aruz-palace" />
         <div className="enquiry__trap" aria-hidden="true">
           <label>
             Leave this empty{" "}
@@ -1016,7 +1014,7 @@ function RegisterInterest() {
   );
 }
 
-export default function KesarHaveli() {
+export default function AruzPalace() {
   return (
     <main id="main">
       <ProjectHero />

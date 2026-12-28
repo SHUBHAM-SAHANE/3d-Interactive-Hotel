@@ -61,8 +61,8 @@ function AboutHero() {
         data-when="load"
         data-delay="0.35"
       >
-        SHUBH Hotel is a boutique Indian hotel concept. Our first two stays
-        are planned for Jaipur and Udaipur.
+        SHUBH Hotel is a boutique Indian hotel concept. Our first two stays are
+        planned for Nashik and Akole.
       </p>
     </section>
   );
@@ -193,8 +193,8 @@ function Philosophy() {
             data-delay="0.4"
           >
             We take our cues from shaded verandahs, textured walls and planted
-            courtyards. These familiar forms work well in Rajasthan’s climate
-            and give guests room to slow down.
+            courtyards. These familiar forms work well in the local climate and
+            give guests room to slow down.
           </p>
         </div>
       </div>
@@ -383,7 +383,7 @@ function LatestProject() {
             data-stagger="0.04"
             data-delay="0.1"
           >
-            Kesar Haveli
+            Aruz palace
           </h2>
           <p
             className="t-base"
@@ -391,17 +391,17 @@ function LatestProject() {
             data-reveal="lines"
             data-delay="0.3"
           >
-            Jaipur, Rajasthan
+            Nashik, Maharashtra
           </p>
         </div>
         <a
           className="latest__media"
-          href="/projects/kesar-haveli/"
+          href="/projects/aruz-palace/"
           data-nav-tone="dark"
           data-nav-live=""
-          aria-label="Explore hotel: Kesar Haveli"
-          data-transition-title="Kesar Haveli"
-          data-transition-meta="Jaipur, Rajasthan"
+          aria-label="Explore hotel: Aruz palace"
+          data-transition-title="Aruz palace"
+          data-transition-meta="Nashik, Maharashtra"
           data-module="grow tip"
           data-grow="fill"
           data-after="0"
@@ -431,9 +431,9 @@ function LatestProject() {
         </a>
         <a
           className="latest__cta footer__link"
-          href="/projects/kesar-haveli/"
-          data-transition-title="Kesar Haveli"
-          data-transition-meta="Jaipur, Rajasthan"
+          href="/projects/aruz-palace/"
+          data-transition-title="Aruz palace"
+          data-transition-meta="Nashik, Maharashtra"
         >
           <span data-module="reveal">Explore Hotel</span>
           <svg

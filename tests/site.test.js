@@ -227,7 +227,7 @@ test("production pages and interactions", async (t) => {
         .first()
         .waitFor({ state: "attached" });
     }
-    if (path === "/projects/kesar-haveli/") {
+    if (path === "/projects/aruz-palace/") {
       await page.locator('button[aria-controls="register-interest"]').click();
       await page.locator("dialog[open]").waitFor();
       await page.keyboard.press("Escape");

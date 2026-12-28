@@ -109,8 +109,8 @@ function HeroStage() {
             <div className="container container--bleed hero__f2-cols">
               <p className="t-base hero__f2-body">
                 SHUBH Hotel brings together boutique stays rooted in the places
-                we call home. Our first hotels take their cues from Jaipur’s
-                courtyards and Udaipur’s lakeside neighbourhoods.
+                we call home. Our first hotels take their cues from Nashik’s
+                courtyards and Akole’s hillside setting.
               </p>
               <p className="t-base hero__f2-body">
                 We make room for the small rituals of travel. A cup of masala
@@ -128,13 +128,13 @@ function HeroStage() {
             <span className="hero__f3-line" aria-hidden="true" />
             <dl className="hero__stats">
               <div className="hero__stat">
-                <dt className="t-xl t-caps">Rajasthan</dt>
+                <dt className="t-xl t-caps">India</dt>
                 <dd className="t-base">
                   Our first stays
                   <br />
-                  in Jaipur and
+                  in Nashik and
                   <br />
-                  Udaipur
+                  Akole
                 </dd>
               </div>
               <div className="hero__stat">
@@ -562,7 +562,7 @@ function ProjectSlides() {
       <div className="projects__fade" data-ref="fade" aria-hidden="true" />
       <div className="projects__track" data-ref="track">
         <div className="projects__slides" data-ref="slides">
-          <article className="slide" data-project="" data-title="Kesar Haveli">
+          <article className="slide" data-project="" data-title="Aruz palace">
             <div className="slide__bg">
               <img
                 width="2000"
@@ -664,7 +664,7 @@ function ProjectSlides() {
                 data-cue-media="(min-width: 1024px)"
                 data-delay="0.15"
               >
-                Jaipur, Rajasthan
+                Nashik, Maharashtra
               </p>
               <h3
                 className="slide__name t-5xl"
@@ -675,14 +675,14 @@ function ProjectSlides() {
                 data-cue="project-0:0.02"
                 data-cue-media="(min-width: 1024px)"
               >
-                Kesar Haveli
+                Aruz palace
               </h3>
             </div>
             <a
               className="hero__cta slide__cta t-base"
-              href="/projects/kesar-haveli/"
-              data-transition-title="Kesar Haveli"
-              data-transition-meta="Jaipur, Rajasthan"
+              href="/projects/aruz-palace/"
+              data-transition-title="Aruz palace"
+              data-transition-meta="Nashik, Maharashtra"
             >
               <span
                 data-module="reveal"
@@ -715,7 +715,7 @@ function ProjectSlides() {
             data-project=""
             data-coming-soon=""
             data-blur=""
-            data-title="Neel Mahal"
+            data-title="shubh palace"
           >
             <div className="slide__bg">
               <img
@@ -744,7 +744,7 @@ function ProjectSlides() {
                 data-cue-media="(min-width: 1024px)"
                 data-delay="0.15"
               >
-                Udaipur, Rajasthan
+                Akole, Maharashtra
               </p>
               <h3
                 className="slide__name t-5xl"
@@ -755,7 +755,7 @@ function ProjectSlides() {
                 data-cue="project-1:0.02"
                 data-cue-media="(min-width: 1024px)"
               >
-                Neel Mahal
+                shubh palace
               </h3>
             </div>
           </article>
@@ -813,28 +813,28 @@ function ProjectSlides() {
               className="pager__item"
               type="button"
               data-go="0"
-              aria-label="Go to Kesar Haveli"
+              aria-label="Go to Aruz palace"
             >
               <span className="pager__track" aria-hidden="true">
                 <span className="pager__fill" />
               </span>
               <span className="pager__num">01</span>
               <span className="pager__label" aria-hidden="true">
-                Kesar Haveli
+                Aruz palace
               </span>
             </button>
             <button
               className="pager__item"
               type="button"
               data-go="1"
-              aria-label="Go to Neel Mahal"
+              aria-label="Go to shubh palace"
             >
               <span className="pager__track" aria-hidden="true">
                 <span className="pager__fill" />
               </span>
               <span className="pager__num">02</span>
               <span className="pager__label" aria-hidden="true">
-                Neel Mahal
+                shubh palace
               </span>
             </button>
             <button
@@ -929,8 +929,8 @@ function ProjectSlides() {
                 data-cue-media="(min-width: 1024px)"
                 data-delay="0.25"
               >
-                Our first two hotels are taking shape in Rajasthan. Sign up for
-                opening dates and news from Jaipur and Udaipur.
+                Our first two hotels are taking shape in Nashik and Akole. Sign
+                up for opening dates and news from Nashik and Akole.
               </p>
             </div>
           </div>
@@ -1076,7 +1076,7 @@ function Featured() {
               data-reveal="self"
               data-y="16"
             >
-              <span className="t-xl">Kesar Haveli</span>
+              <span className="t-xl">Aruz palace</span>
             </div>
           </div>
           <div
@@ -1089,13 +1089,13 @@ function Featured() {
               <br />
               in the heart
               <br />
-              of the Pink City
+              of Nashik
               <br />
-              in Rajasthan.
+              in Maharashtra.
             </h2>
-            <a className="hero__cta t-base" href="/projects/kesar-haveli/">
+            <a className="hero__cta t-base" href="/projects/aruz-palace/">
               <span data-module="reveal" data-delay="0.3">
-                Explore Kesar Haveli
+                Explore Aruz palace
               </span>{" "}
               <span
                 className="slide__arrow"
@@ -1129,7 +1129,7 @@ function Featured() {
           data-module="reveal"
           data-reveal="lines"
         >
-          Jaipur, Rajasthan · Concept imagery
+          Nashik, Maharashtra · Concept imagery
         </p>
       </div>
     </section>
@@ -1238,8 +1238,8 @@ function Teams() {
           <span className="t-base">Courtyard café</span>
           <span className="t-base">Neighbourhood walks</span>
           <span className="t-base">Indian craft</span>
-          <span className="t-base">Jaipur</span>
-          <span className="t-base">Udaipur</span>
+          <span className="t-base">Nashik</span>
+          <span className="t-base">Akole</span>
         </div>
       </div>
     </section>

@@ -17,7 +17,7 @@ export default function Menu() {
         <a
           className="menu__image"
           data-ref="image"
-          href="/projects/kesar-haveli/"
+          href="/projects/aruz-palace/"
           aria-label="Explore hotel"
         >
           <div className="menu__shots" data-ref="shots" />
@@ -50,7 +50,7 @@ export default function Menu() {
               data-delay="0.27"
               data-reverse-speed="7"
             >
-              Kesar Haveli
+              Aruz palace
             </p>
             <p
               className="menu__loc t-base"
@@ -62,7 +62,7 @@ export default function Menu() {
               data-delay="0.33"
               data-reverse-speed="7"
             >
-              Jaipur, Rajasthan
+              Nashik, Maharashtra
             </p>
           </div>
         </div>
@@ -89,14 +89,14 @@ export default function Menu() {
             <li>
               <a
                 className="menu__project"
-                href="/projects/kesar-haveli/"
+                href="/projects/aruz-palace/"
                 data-latest=""
-                data-transition-title="Kesar Haveli"
-                data-transition-meta="Jaipur, Rajasthan"
+                data-transition-title="Aruz palace"
+                data-transition-meta="Nashik, Maharashtra"
                 data-image="/media/projects/2026/10/granvia-aerial-dusk-1-1024x571.webp"
                 data-srcset="/media/projects/2026/10/granvia-aerial-dusk-1.webp 2000w, /media/projects/2026/10/granvia-aerial-dusk-1-300x167.webp 300w, /media/projects/2026/10/granvia-aerial-dusk-1-1024x571.webp 1024w, /media/projects/2026/10/granvia-aerial-dusk-1-768x429.webp 768w, /media/projects/2026/10/granvia-aerial-dusk-1-1536x857.webp 1536w, /media/projects/2026/10/granvia-aerial-dusk-1-1200x670.webp 1200w"
-                data-title="Kesar Haveli"
-                data-location="Jaipur, Rajasthan"
+                data-title="Aruz palace"
+                data-location="Nashik, Maharashtra"
               >
                 <span
                   className="menu__project-name"
@@ -107,7 +107,7 @@ export default function Menu() {
                   data-delay="0.27"
                   data-reverse-speed="7"
                 >
-                  Kesar Haveli
+                  Aruz palace
                 </span>
                 <span
                   className="menu__project-loc"
@@ -119,7 +119,7 @@ export default function Menu() {
                   data-delay="0.3"
                   data-reverse-speed="7"
                 >
-                  Jaipur, Rajasthan
+                  Nashik, Maharashtra
                 </span>
               </a>
             </li>
@@ -128,12 +128,12 @@ export default function Menu() {
                 className="menu__project"
                 aria-disabled="true"
                 data-blur=""
-                data-transition-title="Neel Mahal"
-                data-transition-meta="Udaipur, Rajasthan"
+                data-transition-title="shubh palace"
+                data-transition-meta="Akole, Maharashtra"
                 data-image="/media/projects/2026/11/la-vida-group-escala-brisbane-1024x550.webp"
                 data-srcset="/media/projects/2026/11/la-vida-group-escala-brisbane.webp 2400w, /media/projects/2026/11/la-vida-group-escala-brisbane-300x161.webp 300w, /media/projects/2026/11/la-vida-group-escala-brisbane-1024x550.webp 1024w, /media/projects/2026/11/la-vida-group-escala-brisbane-768x413.webp 768w, /media/projects/2026/11/la-vida-group-escala-brisbane-1536x826.webp 1536w, /media/projects/2026/11/la-vida-group-escala-brisbane-2048x1101.webp 2048w, /media/projects/2026/11/la-vida-group-escala-brisbane-1200x645.webp 1200w"
-                data-title="Neel Mahal"
-                data-location="Udaipur, Rajasthan"
+                data-title="shubh palace"
+                data-location="Akole, Maharashtra"
               >
                 <span
                   className="menu__project-name"
@@ -144,7 +144,7 @@ export default function Menu() {
                   data-delay="0.33"
                   data-reverse-speed="7"
                 >
-                  Neel Mahal
+                  shubh palace
                 </span>
                 <span
                   className="menu__project-loc"
@@ -156,7 +156,7 @@ export default function Menu() {
                   data-delay="0.36"
                   data-reverse-speed="7"
                 >
-                  Udaipur, Rajasthan
+                  Akole, Maharashtra
                 </span>
               </a>
             </li>
@@ -341,11 +341,11 @@ export default function Menu() {
             >
               <a
                 className="menu__contact-link"
-                href="https://www.google.com/maps/search/?api=1&amp;query=Jaipur%2C+Rajasthan%2C+India"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Nashik%2C+Maharashtra%2C+India"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Jaipur, Rajasthan, India
+                Nashik, Maharashtra, India
               </a>
             </p>{" "}
           </div>

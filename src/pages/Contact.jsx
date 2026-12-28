@@ -243,8 +243,8 @@ function Enquiry() {
                 aria-describedby="enq-project-error"
               >
                 <option value="">Hotel of interest</option>
-                <option value="kesar-haveli">Kesar Haveli</option>
-                <option value="neel-mahal">Neel Mahal</option>
+                <option value="aruz-palace">Aruz palace</option>
+                <option value="shubh-palace">shubh palace</option>
               </select>
               <p
                 className="field__error"
@@ -395,11 +395,11 @@ function Enquiry() {
               >
                 <a
                   className="footer__link"
-                  href="https://www.google.com/maps/search/?api=1&amp;query=Jaipur%2C+Rajasthan%2C+India"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Nashik%2C+Maharashtra%2C+India"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Jaipur, Rajasthan, India
+                  Nashik, Maharashtra, India
                 </a>
               </p>{" "}
             </div>
