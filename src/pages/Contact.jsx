@@ -369,7 +369,7 @@ function Enquiry() {
               >
                 Contact
               </p>
-              <a className="footer__link" href="mailto:stay@shubh.example">
+              <a className="footer__link" href="mailto:shubhamsahane0718@gmail.com">
                 <span data-module="reveal" data-when="load" data-delay="0.35">
                   stay@shubh.example
                 </span>

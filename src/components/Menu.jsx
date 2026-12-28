@@ -303,7 +303,7 @@ export default function Menu() {
             </p>
             <a
               className="menu__contact-link t-base"
-              href="mailto:stay@shubh.example"
+              href="mailto:shubhamsahane0718@gmail.com"
               data-module="reveal"
               data-duration="0.7"
               data-reveal="lines"

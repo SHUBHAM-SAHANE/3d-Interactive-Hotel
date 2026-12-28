@@ -103,7 +103,7 @@ export default function Footer() {
               </div>
               <div className="footer__contact">
                 <p className="footer__label">Contact</p>
-                <a className="footer__link" href="mailto:stay@shubh.example">
+                <a className="footer__link" href="mailto:shubhamsahane0718@gmail.com">
                   stay@shubh.example
                 </a>{" "}
                 <hr className="footer__hr" />
@@ -144,6 +144,7 @@ export default function Footer() {
                   className="footer__dapple"
                   data-module="tree-shadow"
                   data-ground-t="0"
+                  data-watch="parent"
                   aria-hidden="true"
                   data-settings={
                     '{"seed":7,"leaves":0.75,"twigs":0.5,"leafSize":1.2,"light":{"colA":"#CDC2B6","colB":"#B3A697","grad":0.5,"gradAngle":0,"opacity":0.9},"blur":2.25,"blurDepth":1.2,"shimmer":0.25,"edge":0.06,"grain":0,"fade":0,"fadeAngle":270,"loop":13,"wind":1.82,"gust":0.05,"desktop":[{"x":0.15,"y":0.55,"size":2.59,"rot":15,"cell":0,"phase":0.4,"sway":0.05,"bend":0.1,"depth":0.2,"flip":0,"opacity":0.85,"blurOff":0.9},{"x":0.38,"y":0.3,"size":2.9,"rot":200,"cell":1,"phase":2.1,"sway":0.05,"bend":0.14,"depth":0.5,"flip":1,"opacity":0.85,"blurOff":0.6},{"x":0.64,"y":0.75,"size":3,"rot":-30,"cell":2,"phase":3.6,"sway":0.05,"bend":0.1,"depth":0.3,"flip":0,"opacity":0.85,"blurOff":0.3},{"x":0.9,"y":0.4,"size":3.4,"rot":160,"cell":4,"phase":5,"sway":0.05,"bend":0.12,"depth":0.6,"flip":1,"opacity":0.85,"blurOff":0.8}],"tablet":[{"x":0.1,"y":0.55,"size":3.2,"rot":15,"cell":0,"phase":0.4,"sway":0.05,"bend":0.1,"depth":0.2,"flip":0,"opacity":0.85,"blurOff":0.3},{"x":0.38,"y":0.3,"size":2.9,"rot":200,"cell":1,"phase":2.1,"sway":0.05,"bend":0.14,"depth":0.5,"flip":1,"opacity":0.85,"blurOff":0.6},{"x":0.64,"y":0.75,"size":3,"rot":-30,"cell":2,"phase":3.6,"sway":0.05,"bend":0.1,"depth":0.3,"flip":0,"opacity":0.85,"blurOff":0.3},{"x":0.9,"y":0.4,"size":3.4,"rot":160,"cell":4,"phase":5,"sway":0.05,"bend":0.12,"depth":0.6,"flip":1,"opacity":0.85,"blurOff":0.8}],"mobile":[{"x":0.1,"y":0.55,"size":3.2,"rot":15,"cell":0,"phase":0.4,"sway":0.05,"bend":0.1,"depth":0.2,"flip":0,"opacity":0.85,"blurOff":0.3},{"x":0.38,"y":0.3,"size":2.9,"rot":200,"cell":1,"phase":2.1,"sway":0.05,"bend":0.14,"depth":0.5,"flip":1,"opacity":0.85,"blurOff":0.6},{"x":0.64,"y":0.75,"size":3,"rot":-30,"cell":2,"phase":3.6,"sway":0.05,"bend":0.1,"depth":0.3,"flip":0,"opacity":0.85,"blurOff":0.3},{"x":0.9,"y":0.4,"size":3.4,"rot":160,"cell":4,"phase":5,"sway":0.05,"bend":0.12,"depth":0.6,"flip":1,"opacity":0.85,"blurOff":0.8}]}'

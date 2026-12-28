@@ -14,9 +14,6 @@ export default function Entrance({ home, label }) {
         className="loader"
         data-loader=""
         data-entrance={home ? "outline" : undefined}
-        data-prefetch-frames="/media/video/hero/v4/{s}/f_{i}.webp"
-        data-prefetch-frame-sets="1280,1600,1920"
-        data-prefetch-frame-count="287"
         role="progressbar"
         aria-label="Loading SHUBH Hotel"
         aria-valuemin="0"

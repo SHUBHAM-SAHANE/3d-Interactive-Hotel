@@ -352,7 +352,7 @@ function Terms() {
             <div className="legal__body legal__prose t-base">
               <p data-module="reveal" data-reveal="lines">
                 If you have any questions about these terms, contact us at{" "}
-                <a href="mailto:stay@shubh.example" className="legal__link">
+                <a href="mailto:shubhamsahane0718@gmail.com" className="legal__link">
                   stay@shubh.example
                 </a>
                 .

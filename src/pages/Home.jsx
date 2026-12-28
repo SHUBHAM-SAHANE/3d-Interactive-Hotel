@@ -10,27 +10,32 @@ function HeroStage() {
       <section className="hero" data-hero="">
         <div className="hero__clip">
           <div className="hero__media" data-entrance-frame="">
-            <img
-              src="/media/img/hero/hero-poster-1920.jpg"
-              srcSet={
-                "/media/img/hero/hero-poster-800.jpg   800w,\n                     /media/img/hero/hero-poster-1600.jpg 1600w,\n                     /media/img/hero/hero-poster-1920.jpg 1920w"
-              }
-              sizes="100vw"
-              alt="A two-storey building of off-form concrete and vertical timber, its balconies planted, set among trees"
-              width="1920"
-              height="1080"
-              fetchPriority="high"
-              data-preload=""
-            />
+            <picture>
+              <source
+                media="(max-width: 767px) and (max-aspect-ratio: 49/72), (pointer: coarse) and (max-width: 1024px) and (max-aspect-ratio: 49/72)"
+                srcSet="/media/video/hero/mobile/portrait/f_000.webp"
+              />
+              <source
+                media="(max-width: 767px), (pointer: coarse) and (max-width: 1024px)"
+                srcSet="/media/video/hero/mobile/landscape/f_000.webp"
+              />
+              <img
+                src="/media/video/hero/desktop/960/f_000.webp"
+                srcSet="/media/video/hero/desktop/960/f_000.webp 960w, /media/video/hero/desktop/1280/f_000.webp 1280w"
+                sizes="100vw"
+                alt="A two-storey building of off-form concrete and vertical timber, its balconies planted, set among trees"
+                width="1920"
+                height="1080"
+                fetchPriority="high"
+                data-preload=""
+              />
+            </picture>
             <canvas
               className="hero__video"
               data-hero-video=""
-              data-frames="/media/video/hero/v4/{s}/f_{i}.webp"
-              data-frame-sets="1280,1600,1920"
-              data-frames-low="/media/video/hero/v4/640/f_{i}.webp"
-              data-frame-count="287"
-              data-frames-phone="/media/video/hero/v3/phone/f_{i}.webp"
-              data-frame-phone-crop="790 0 980 1440"
+              data-frames="/media/video/hero/desktop/{s}/f_{i}.webp"
+              data-frame-sets="960,1280"
+              data-frame-count="145"
               data-mobile-frame-count="97"
               data-mobile-portrait-frames="/media/video/hero/mobile/portrait/f_{i}.webp"
               data-mobile-landscape-frames="/media/video/hero/mobile/landscape/f_{i}.webp"
@@ -446,7 +451,6 @@ function ProjectSlides() {
                 height="343"
                 alt=""
                 loading="lazy"
-                data-warm=""
                 decoding="async"
                 fetchPriority="low"
               />
@@ -458,7 +462,6 @@ function ProjectSlides() {
                 height="343"
                 alt=""
                 loading="lazy"
-                data-warm=""
                 decoding="async"
                 fetchPriority="low"
               />
@@ -470,7 +473,6 @@ function ProjectSlides() {
                 height="343"
                 alt=""
                 loading="lazy"
-                data-warm=""
                 decoding="async"
                 fetchPriority="low"
               />
@@ -482,7 +484,6 @@ function ProjectSlides() {
                 height="343"
                 alt=""
                 loading="lazy"
-                data-warm=""
                 decoding="async"
                 fetchPriority="low"
               />
@@ -499,7 +500,6 @@ function ProjectSlides() {
                 alt=""
                 decoding="async"
                 loading="lazy"
-                data-warm=""
                 fetchPriority="auto"
                 sizes="auto, (max-aspect-ratio: 16/9) 179vh, 100vw"
                 srcSet="/media/projects/2026/10/granvia-aerial-dusk-1.webp 2000w, /media/projects/2026/10/granvia-aerial-dusk-1-300x167.webp 300w, /media/projects/2026/10/granvia-aerial-dusk-1-1024x571.webp 1024w, /media/projects/2026/10/granvia-aerial-dusk-1-768x429.webp 768w, /media/projects/2026/10/granvia-aerial-dusk-1-1536x857.webp 1536w, /media/projects/2026/10/granvia-aerial-dusk-1-1200x670.webp 1200w"
@@ -512,7 +512,6 @@ function ProjectSlides() {
                 height="343"
                 alt=""
                 loading="lazy"
-                data-warm=""
                 decoding="async"
                 fetchPriority="low"
               />
@@ -524,7 +523,6 @@ function ProjectSlides() {
                 height="343"
                 alt=""
                 loading="lazy"
-                data-warm=""
                 decoding="async"
                 fetchPriority="low"
               />
@@ -536,7 +534,6 @@ function ProjectSlides() {
                 height="343"
                 alt=""
                 loading="lazy"
-                data-warm=""
                 decoding="async"
                 fetchPriority="low"
               />
@@ -548,7 +545,6 @@ function ProjectSlides() {
                 height="343"
                 alt=""
                 loading="lazy"
-                data-warm=""
                 decoding="async"
                 fetchPriority="low"
               />
@@ -572,7 +568,6 @@ function ProjectSlides() {
                 alt=""
                 decoding="async"
                 loading="lazy"
-                data-warm=""
                 fetchPriority="auto"
                 sizes="auto, (max-aspect-ratio: 16/9) 179vh, 100vw"
                 srcSet="/media/projects/2026/10/granvia-aerial-dusk-1.webp 2000w, /media/projects/2026/10/granvia-aerial-dusk-1-300x167.webp 300w, /media/projects/2026/10/granvia-aerial-dusk-1-1024x571.webp 1024w, /media/projects/2026/10/granvia-aerial-dusk-1-768x429.webp 768w, /media/projects/2026/10/granvia-aerial-dusk-1-1536x857.webp 1536w, /media/projects/2026/10/granvia-aerial-dusk-1-1200x670.webp 1200w"
@@ -596,7 +591,6 @@ function ProjectSlides() {
                 alt="Architectural concept render"
                 decoding="async"
                 loading="lazy"
-                data-warm=""
                 fetchPriority="low"
                 sizes="auto, 70vw"
                 srcSet="/media/projects/2026/10/granvia-aerial-dusk-1.webp 2000w, /media/projects/2026/10/granvia-aerial-dusk-1-300x167.webp 300w, /media/projects/2026/10/granvia-aerial-dusk-1-1024x571.webp 1024w, /media/projects/2026/10/granvia-aerial-dusk-1-768x429.webp 768w, /media/projects/2026/10/granvia-aerial-dusk-1-1536x857.webp 1536w, /media/projects/2026/10/granvia-aerial-dusk-1-1200x670.webp 1200w"
@@ -609,7 +603,6 @@ function ProjectSlides() {
                 alt="Architectural concept render"
                 decoding="async"
                 loading="lazy"
-                data-warm=""
                 fetchPriority="low"
                 srcSet="/media/projects/2026/10/granvia-cafe-sign-1200x1789.webp 1200w, /media/projects/2026/10/granvia-cafe-sign-201x300.webp 201w, /media/projects/2026/10/granvia-cafe-sign-687x1024.webp 687w, /media/projects/2026/10/granvia-cafe-sign-768x1145.webp 768w, /media/projects/2026/10/granvia-cafe-sign-1030x1536.webp 1030w, /media/projects/2026/10/granvia-cafe-sign-1374x2048.webp 1374w, /media/projects/2026/10/granvia-cafe-sign.webp 1610w"
                 sizes="auto, (max-width: 1200px) 100vw, 1200px"
@@ -622,7 +615,6 @@ function ProjectSlides() {
                 alt="Architectural concept render"
                 decoding="async"
                 loading="lazy"
-                data-warm=""
                 fetchPriority="low"
                 srcSet="/media/projects/2026/10/granvia-arch-door-1200x1789.webp 1200w, /media/projects/2026/10/granvia-arch-door-201x300.webp 201w, /media/projects/2026/10/granvia-arch-door-687x1024.webp 687w, /media/projects/2026/10/granvia-arch-door-768x1145.webp 768w, /media/projects/2026/10/granvia-arch-door-1030x1536.webp 1030w, /media/projects/2026/10/granvia-arch-door-1374x2048.webp 1374w, /media/projects/2026/10/granvia-arch-door.webp 1610w"
                 sizes="auto, (max-width: 1200px) 100vw, 1200px"
@@ -635,7 +627,6 @@ function ProjectSlides() {
                 alt="Architectural concept render"
                 decoding="async"
                 loading="lazy"
-                data-warm=""
                 fetchPriority="low"
                 srcSet="/media/projects/2026/10/granvia-planter-wall-1200x670.webp 1200w, /media/projects/2026/10/granvia-planter-wall-300x168.webp 300w, /media/projects/2026/10/granvia-planter-wall-1024x572.webp 1024w, /media/projects/2026/10/granvia-planter-wall-768x429.webp 768w, /media/projects/2026/10/granvia-planter-wall-1536x858.webp 1536w, /media/projects/2026/10/granvia-planter-wall-2048x1143.webp 2048w"
                 sizes="auto, (max-width: 1200px) 100vw, 1200px"
@@ -648,7 +639,6 @@ function ProjectSlides() {
                 alt="A couple and their dog at the café entry"
                 decoding="async"
                 loading="lazy"
-                data-warm=""
                 fetchPriority="low"
                 srcSet="/media/projects/2026/10/granvia-cafe-entry-1200x1789.webp 1200w, /media/projects/2026/10/granvia-cafe-entry-201x300.webp 201w, /media/projects/2026/10/granvia-cafe-entry-687x1024.webp 687w, /media/projects/2026/10/granvia-cafe-entry-768x1145.webp 768w, /media/projects/2026/10/granvia-cafe-entry-1030x1536.webp 1030w, /media/projects/2026/10/granvia-cafe-entry-1374x2048.webp 1374w, /media/projects/2026/10/granvia-cafe-entry.webp 1610w"
                 sizes="auto, (max-width: 1200px) 100vw, 1200px"
@@ -726,7 +716,6 @@ function ProjectSlides() {
                 alt=""
                 decoding="async"
                 loading="lazy"
-                data-warm=""
                 fetchPriority="low"
                 sizes="auto, (max-aspect-ratio: 16/9) 179vh, 100vw"
                 srcSet="/media/projects/2026/11/la-vida-group-escala-brisbane.webp 2400w, /media/projects/2026/11/la-vida-group-escala-brisbane-300x161.webp 300w, /media/projects/2026/11/la-vida-group-escala-brisbane-1024x550.webp 1024w, /media/projects/2026/11/la-vida-group-escala-brisbane-768x413.webp 768w, /media/projects/2026/11/la-vida-group-escala-brisbane-1536x826.webp 1536w, /media/projects/2026/11/la-vida-group-escala-brisbane-2048x1101.webp 2048w, /media/projects/2026/11/la-vida-group-escala-brisbane-1200x645.webp 1200w"
@@ -775,7 +764,6 @@ function ProjectSlides() {
                 alt=""
                 decoding="async"
                 loading="lazy"
-                data-warm=""
                 fetchPriority="low"
                 sizes="auto, (max-aspect-ratio: 16/9) 179vh, 100vw"
                 srcSet="/media/projects/2026/10/la-vida-group-concrete-tower-pavilion-pond-garden.webp 2000w, /media/projects/2026/10/la-vida-group-concrete-tower-pavilion-pond-garden-300x167.webp 300w, /media/projects/2026/10/la-vida-group-concrete-tower-pavilion-pond-garden-1024x571.webp 1024w, /media/projects/2026/10/la-vida-group-concrete-tower-pavilion-pond-garden-768x429.webp 768w, /media/projects/2026/10/la-vida-group-concrete-tower-pavilion-pond-garden-1536x857.webp 1536w, /media/projects/2026/10/la-vida-group-concrete-tower-pavilion-pond-garden-1200x670.webp 1200w"
@@ -876,7 +864,6 @@ function ProjectSlides() {
               width="2400"
               height="310"
               loading="lazy"
-              data-warm=""
               decoding="async"
               fetchPriority="low"
             />
@@ -888,7 +875,6 @@ function ProjectSlides() {
               width="2400"
               height="310"
               loading="lazy"
-              data-warm=""
               decoding="async"
               fetchPriority="low"
             />
@@ -900,7 +886,6 @@ function ProjectSlides() {
               width="2400"
               height="310"
               loading="lazy"
-              data-warm=""
               decoding="async"
               fetchPriority="low"
             />
@@ -1047,7 +1032,6 @@ function Featured() {
             width="1600"
             height="2572"
             loading="lazy"
-            data-warm=""
             decoding="async"
             fetchPriority="low"
             data-module="parallax"
@@ -1154,7 +1138,6 @@ function Teams() {
             width="1800"
             height="2026"
             loading="lazy"
-            data-warm=""
             decoding="async"
             fetchPriority="low"
           />
